@@ -3,7 +3,7 @@
 // How the joke is built:
 //   setup — the slice watched the other seven leave through the crack
 //           in the lid, heading for warm plates while it stayed behind.
-//   turn  — the box goes dark, which sounds like a sad ending.
+//   turn  — someone shuts the lid on it, which sounds like a sad ending.
 //   punch — it reframes itself as tomorrow's "cold open": a TV term
 //           and, for a slice waiting in the fridge, literally true.
 
@@ -12,8 +12,8 @@ import { join } from "node:path";
 
 // The line itself, kept as plain data so it is easy to read and check.
 const line =
-  "I watched seven slices leave through the lid's crack for warm plates, " +
-  "then the box went dark — apparently I'm tomorrow's cold open.";
+  "I watched seven slices escape through the lid's crack to warm plates, " +
+  "then someone shut the lid on me — I'm tomorrow's cold open.";
 
 // Sanity checks before anything touches disk. The gate wants a single
 // line of UTF-8 text, 1–140 characters and not just whitespace, so we
